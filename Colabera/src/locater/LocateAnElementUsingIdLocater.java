@@ -11,7 +11,7 @@ public class LocateAnElementUsingIdLocater {
 		ChromeDriver driver=new ChromeDriver();
 		driver.manage().window().maximize();
 		driver.get("https://demo.actitime.com/login.do");
-		WebElement usernameTextField=driver.findElement(By.name("username"));
+		WebElement usernameTextField=driver.findElement(By.id("FirstName"));
 		usernameTextField.sendKeys("Kunal");
 		driver.findElement(By.name("pwd")).sendKeys("Abcd123");
 		driver.findElement(By.id("loginButton")).click();
