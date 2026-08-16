@@ -12,9 +12,10 @@ public class LocateAnElementUsingIdLocater {
 		driver.manage().window().maximize();
 		driver.get("https://demo.actitime.com/login.do");
 		WebElement usernameTextField=driver.findElement(By.id("FirstName"));
-		usernameTextField.sendKeys("Kunal");
-		driver.findElement(By.name("pwd")).sendKeys("Abcd123");
-		driver.findElement(By.id("loginButton")).click();
+		usernameTextField.sendKeys("Ayush");
+		driver.findElement(By.id("LastName")).sendKeys("Abcd123");
+		driver.findElement(By.id("Email")).sendKeys("ayushtripathi@gmail.com");
+		driver.findElement(By.xpath("//span[text()=\"Let's Go\"]")).click();
 	
 
 	}
